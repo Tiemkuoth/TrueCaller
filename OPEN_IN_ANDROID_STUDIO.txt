@@ -1,0 +1,67 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO OPEN THIS PROJECT IN ANDROID STUDIO
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Launch Android Studio
+   - Open Android Studio application
+
+STEP 2: Open Project
+   - Click "File" menu
+   - Click "Open"
+   - Navigate to this folder: TC
+   - Click "OK"
+
+STEP 3: Wait for Gradle Sync
+   - Android Studio will automatically sync Gradle
+   - This may take 2-5 minutes on first open
+   - You'll see "Gradle sync finished" when done
+
+STEP 4: Run the App
+   - Connect your Android device via USB
+     OR
+   - Start an Android emulator
+   
+   - Click the green ▶️ "Run" button
+   - Select your device
+   - App will install and launch
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ Gradle sync fails?
+   → File > Settings > Build > Gradle > Gradle JDK
+   → Select Java 17
+
+❌ Can't find Java 17?
+   → Download from: https://adoptium.net/temurin/releases/?version=17
+   → Install and restart Android Studio
+
+❌ Build errors?
+   → Build > Clean Project
+   → Build > Rebuild Project
+
+❌ App crashes on launch?
+   → Grant all permissions in Android settings
+
+═══════════════════════════════════════════════════════════════
+  QUICK REFERENCE
+═══════════════════════════════════════════════════════════════
+
+📁 Project Location: C:\Users\TIEMKUOTH_2\Desktop\TC
+📱 Package Name: com.truecaller.app
+🎯 Min SDK: 24 (Android 7.0)
+🎯 Target SDK: 34 (Android 14)
+
+📚 Documentation:
+   - README.md - Main documentation
+   - QUICK_START.md - Quick setup guide
+   - PROJECT_STATUS.md - Current status
+
+═══════════════════════════════════════════════════════════════
+
+✅ YOUR PROJECT IS READY TO BUILD!
+
+Just open this folder in Android Studio and click Run ▶️
+
+═══════════════════════════════════════════════════════════════

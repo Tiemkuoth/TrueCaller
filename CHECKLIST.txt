@@ -1,0 +1,112 @@
+═══════════════════════════════════════════════════════════════
+  TRUECALLER APK BUILD CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+PART 1: SETUP (One-Time Only)
+═══════════════════════════════════════════════════════════════
+
+[ ] Step 1: Install Git
+    → Download: https://git-scm.com/downloads
+    → Install with default settings
+    → Restart computer
+    → Test: Open Command Prompt, type: git --version
+
+[ ] Step 2: Create GitHub Account
+    → Go to: https://github.com/signup
+    → Enter email, password, username
+    → Verify email
+    → Choose Free plan
+
+═══════════════════════════════════════════════════════════════
+PART 2: UPLOAD CODE TO GITHUB
+═══════════════════════════════════════════════════════════════
+
+[ ] Step 3: Create Repository
+    → Go to: https://github.com/new
+    → Name: truecaller-app
+    → Select: PUBLIC (important!)
+    → Click: Create repository
+    → Copy the repository URL
+
+[ ] Step 4: Upload Code
+    → Open your TC folder
+    → Double-click: QUICK_BUILD_GITHUB.bat
+    → Paste repository URL when asked
+    → Wait for "SUCCESS!" message
+
+═══════════════════════════════════════════════════════════════
+PART 3: WAIT FOR BUILD
+═══════════════════════════════════════════════════════════════
+
+[ ] Step 5: Go to Actions Tab
+    → Open: https://github.com/YOUR_USERNAME/truecaller-app
+    → Click: "Actions" tab (at top)
+    → See: "Build Android APK" running
+
+[ ] Step 6: Wait for Green Checkmark
+    → Refresh page every minute
+    → Wait for: ✅ Green checkmark (10 minutes)
+    → If ❌ red, see troubleshooting
+
+═══════════════════════════════════════════════════════════════
+PART 4: DOWNLOAD APK
+═══════════════════════════════════════════════════════════════
+
+[ ] Step 7: Download APK
+    → Click on the green build
+    → Scroll to bottom
+    → Find: "Artifacts" section
+    → Click: "truecaller-debug-apk"
+    → ZIP file downloads
+
+[ ] Step 8: Extract ZIP
+    → Right-click ZIP file
+    → Click: Extract All
+    → Find: app-debug.apk inside
+
+═══════════════════════════════════════════════════════════════
+PART 5: INSTALL ON PHONE
+═══════════════════════════════════════════════════════════════
+
+[ ] Step 9: Transfer to Phone
+    → USB cable, Google Drive, or Email
+    → Copy app-debug.apk to phone
+
+[ ] Step 10: Install APK
+    → Tap app-debug.apk on phone
+    → Enable "Unknown sources" if asked
+    → Tap Install
+    → Tap Open
+
+[ ] Step 11: Setup App
+    → Grant all permissions
+    → Go to Settings in app
+    → Enter your name
+    → Enable Call Announcer
+    → Test with a call!
+
+═══════════════════════════════════════════════════════════════
+DONE! 🎉
+═══════════════════════════════════════════════════════════════
+
+Your app will now announce:
+"[Your Name], you have incoming call from [Caller Name]"
+
+═══════════════════════════════════════════════════════════════
+QUICK HELP
+═══════════════════════════════════════════════════════════════
+
+Need detailed steps?
+→ Read: GITHUB_STEP_BY_STEP.md
+
+Git not working?
+→ Install from: https://git-scm.com/downloads
+
+Build failed?
+→ Make sure repository is PUBLIC
+→ Try pushing again
+
+Can't find APK?
+→ Check "Artifacts" section at bottom of build page
+
+═══════════════════════════════════════════════════════════════
