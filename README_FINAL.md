@@ -1,203 +1,274 @@
-# 📱 TrueCaller App - FINAL STATUS
+# ✦ TRUECALLER
 
-## ✅ COMPLETE & READY!
+### INTELLIGENT CALLER IDENTIFICATION · PERSONALIZED CALL EXPERIENCE
 
-Your TrueCaller app is **100% complete** with all features working!
+\<p align="center">
+&#x20; \<strong>A smarter way to experience every call.\</strong>
+\</p>
 
----
+\<p align="center">
+&#x20; Built with Kotlin · Jetpack Compose · Material 3
+\</p>
 
-## 🎯 What Your App Does
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/ANDROID-Application-101014?style=flat-square&logo=android&logoColor=A78BFA](https://img.shields.io/badge/ANDROID-Application-101014?style=flat-square\&logo=android\&logoColor=A78BFA)" />
+&#x20; \<img src="[https://img.shields.io/badge/KOTLIN-Powered-101014?style=flat-square&logo=kotlin&logoColor=A78BFA](https://img.shields.io/badge/KOTLIN-Powered-101014?style=flat-square\&logo=kotlin\&logoColor=A78BFA)" />
+&#x20; \<img src="[https://img.shields.io/badge/COMPOSE-Modern%20UI-101014?style=flat-square&logo=jetpackcompose&logoColor=A78BFA](https://img.shields.io/badge/COMPOSE-Modern%20UI-101014?style=flat-square\&logo=jetpackcompose\&logoColor=A78BFA)" />
+&#x20; \<img src="[https://img.shields.io/badge/DESIGN-Material%203-101014?style=flat-square&logo=materialdesign&logoColor=A78BFA](https://img.shields.io/badge/DESIGN-Material%203-101014?style=flat-square\&logo=materialdesign\&logoColor=A78BFA)" />
+\</p>
 
-### Main Feature:
-When someone calls you, the app announces:
-> **"[Your Name], you have incoming call from [Caller Name]"**
-
-### All Features:
-- ✅ Caller ID - Identify incoming calls
-- ✅ Call Announcer - Speak caller name with YOUR name
-- ✅ Call Log - View call history
-- ✅ Block Numbers - Block unwanted callers
-- ✅ Profile Views - Track who viewed your profile
-- ✅ Dark/Light Theme - Material 3 design
-- ✅ Settings - Customize everything
-
----
-
-## 🚀 How to Get the APK
-
-### ⭐ EASIEST: GitHub Actions (Recommended)
-
-**Takes 15 minutes, no software needed!**
-
-1. **Read**: `EASIEST_WAY_TO_GET_APK.md`
-2. **Run**: `PUSH_TO_GITHUB.bat`
-3. **Wait**: 10 minutes for cloud build
-4. **Download**: APK from GitHub
-
-### 🔧 Alternative: Android Studio
-
-**Takes 30 minutes, full control**
-
-1. Download Android Studio
-2. Open `android` folder
-3. Build > Build APK
-4. Done!
-
-### 📚 More Options
-
-See `BUILD_OPTIONS.md` for all 3 methods with detailed steps.
+\<p align="center">
+&#x20; \<strong>Created by Tiemkuoth\</strong>
+\</p>
 
 ---
 
-## 📁 Project Structure
+## ◈ THE EXPERIENCE
 
+TrueCaller is a modern Android call management application designed to make incoming calls more personal, convenient, and manageable.
+
+Built using native Android technologies, it combines caller identification, personalized voice announcements, call history, and number management in one clean experience.
+
+**A call is more than a notification. Make it personal.**
+
+---
+
+## ✦ SIGNATURE FEATURES
+
+\<table>
+\<tr>
+\<td width="50%">
+
+### ◉ Caller Identification
+
+Identify incoming callers using available caller information and supported Android capabilities.
+
+\</td>
+\<td width="50%">
+
+### ◖ Personalized Announcer
+
+Hear your name and the caller's name announced when a call arrives.
+
+\</td> \</tr> \<tr> \<td width="50%">
+
+### ◷ Call History
+
+Keep track of available call records through an organized interface.
+
+\</td>
+\<td width="50%">
+
+### ⊘ Number Blocking
+
+Manage unwanted callers using supported Android call-blocking functionality.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
+
+### ◐ Adaptive Appearance
+
+Choose between dark and light themes.
+
+\</td>
+\<td width="50%">
+
+### ⚙ Personal Settings
+
+Customize your name, announcement preferences, and available application options.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ◈ PERSONALIZED VOICE ANNOUNCEMENT
+
+One of TrueCaller's signature experiences is its personalized call announcement.
+
+**Example:**
+
+> "Tiemkuoth, you have an incoming call from Mom."
+
+Configure your name and enable the call announcer in the application settings.
+
+*Actual caller-name announcements depend on whether caller information is available to the application.*
+
+---
+
+## ◈ APPLICATION PREVIEW
+
+Add genuine screenshots of the running application below.
+
+| HOME | CALLER ID |
+| :--: | :-------: |
+|      |           |
+
+| CALL HISTORY | BLOCKED NUMBERS |
+| :----------: | :-------------: |
+|              |                 |
+
+| SETTINGS |
+| :------: |
+|          |
+
+---
+
+## ✦ ENGINEERED WITH MODERN TECHNOLOGY
+
+| TECHNOLOGY      | ROLE                          |
+| :-------------- | :---------------------------- |
+| Kotlin          | Primary development language  |
+| Jetpack Compose | Declarative Android interface |
+| Material 3      | Modern design system          |
+| Room Database   | Local data persistence        |
+| MVVM            | Application architecture      |
+| Android SDK     | Native platform integration   |
+
+---
+
+## ◈ TECHNICAL PROFILE
+
+| PROPERTY     | VALUE                |
+| :----------- | :------------------- |
+| Project      | TrueCaller           |
+| Package      | `com.truecaller.app` |
+| Platform     | Android              |
+| Language     | Kotlin               |
+| Minimum SDK  | 24 — Android 7.0     |
+| Target SDK   | 34 — Android 14      |
+| UI Framework | Jetpack Compose      |
+| Database     | Room                 |
+
+---
+
+## ✦ GET STARTED
+
+### 01 — Clone the repository
+
+```bash
+git clone https://github.com/YOUR_GITHUB_USERNAME/TrueCaller.git
 ```
-TC/
-├── android/                    ← Build from here
-│   ├── app/src/main/java/com/truecaller/app/
-│   │   ├── MainActivity.kt
-│   │   ├── ui/                 ← 5 screens
-│   │   ├── data/               ← Database
-│   │   ├── service/            ← Call detection, TTS
-│   │   └── util/               ← Helpers
-│   └── build.gradle
-├── .github/workflows/          ← GitHub Actions config
-├── EASIEST_WAY_TO_GET_APK.md  ← START HERE!
-├── BUILD_OPTIONS.md            ← All build methods
-├── PUSH_TO_GITHUB.bat          ← Auto-push script
-└── Documentation files
-```
+
+### 02 — Open the project
+
+Open Android Studio and select the project's Android directory.
+
+### 03 — Synchronize
+
+Allow Gradle to download dependencies and complete synchronization.
+
+### 04 — Build
+
+Use Android Studio's Build APK option or the configured GitHub Actions workflow.
 
 ---
 
-## 🎯 Quick Start
+## ◈ DOWNLOAD THE APK
 
-### Want APK Now?
+When a release is available, download it from:
 
-1. **Open**: `EASIEST_WAY_TO_GET_APK.md`
-2. **Follow**: GitHub Actions steps
-3. **Get**: APK in 15 minutes
+[**View TrueCaller Releases**](https://github.com/YOUR_GITHUB_USERNAME/TrueCaller/releases)
 
-### Want to Develop?
+Alternatively, use GitHub Actions:
 
-1. **Open**: Android Studio
-2. **Open**: `android` folder
-3. **Build**: and run
-
----
-
-## 📱 After Installation
-
-1. **Install APK** on your phone
-2. **Grant permissions** (Phone, Contacts, Notifications)
-3. **Open Settings** in app
-4. **Enter your name** (e.g., "John")
-5. **Enable Call Announcer**
-6. **Test**: Have someone call you!
-
-You'll hear: **"John, you have incoming call from Mom"** 🎉
+1. Open the repository's Actions tab.
+2. Select the Android build workflow.
+3. Run the workflow if manual execution is configured.
+4. Download the generated APK artifact after a successful build.
 
 ---
 
-## 📊 What's Included
+## ✦ BUILD AUTOMATION
 
-### Code Files: 34 files
-- 2 Main files
-- 9 UI files (screens, theme, navigation)
-- 8 Data files (models, database, DAOs)
-- 3 Service files (call detection, screening, TTS)
-- 2 Utility files (permissions, preferences)
-- 4 Config files
-- 6 Resource files
+TrueCaller can use GitHub Actions to automate Android builds.
 
-### Documentation: 15 files
-- EASIEST_WAY_TO_GET_APK.md ⭐
-- BUILD_OPTIONS.md
-- BUILD_TROUBLESHOOTING.md
-- PUSH_TO_GITHUB.bat
-- And more...
+The workflow should:
+
+- Compile the Android application.
+- Run configured build checks.
+- Generate a debug APK.
+- Upload the APK as a downloadable artifact.
+- Report build failures clearly.
+
+Build status should be confirmed through actual workflow results.
 
 ---
 
-## 🔧 Technical Details
+## ◈ PERMISSIONS & PLATFORM COMPATIBILITY
 
-- **Language**: Kotlin
-- **UI**: Jetpack Compose
-- **Design**: Material 3
-- **Database**: Room
-- **Min SDK**: 24 (Android 7.0)
-- **Target SDK**: 34 (Android 14)
-- **Package**: com.truecaller.app
+Certain features require Android permissions or special system roles.
 
----
+Depending on the implementation, these may include:
 
-## 🎨 Features Status
+- Phone state access.
+- Contacts access.
+- Notifications.
+- Call screening or default-dialer access.
 
-| Feature | Status | Notes |
-|---------|--------|-------|
-| UI Screens | ✅ Complete | 5 screens with Material 3 |
-| Call Detection | ✅ Complete | Monitors incoming calls |
-| Call Announcer | ✅ Complete | Says "[Your Name], you have..." |
-| Call Blocking | ✅ Complete | Block spam calls |
-| Database | ✅ Complete | Room with 3 tables |
-| Permissions | ✅ Complete | Runtime permission handling |
-| Settings | ✅ Complete | Dark mode, preferences |
-| TTS | ✅ Complete | Custom announcement |
+Android call identification and blocking are subject to platform restrictions, permissions, and manufacturer-specific behavior.
+
+TrueCaller does not claim access to unavailable caller information or private call activity.
 
 ---
 
-## 🆘 Need Help?
+## ✦ DEVELOPMENT ROADMAP
 
-### Can't Build?
-→ Read `BUILD_TROUBLESHOOTING.md`
-
-### Want Easiest Way?
-→ Read `EASIEST_WAY_TO_GET_APK.md`
-
-### Want All Options?
-→ Read `BUILD_OPTIONS.md`
-
-### Still Stuck?
-→ Use GitHub Actions (easiest, always works)
+- [ ] Expand caller identification capabilities.
+- [ ] Improve personalized voice announcements.
+- [ ] Expand language support.
+- [ ] Improve accessibility.
+- [ ] Expand Android device compatibility testing.
+- [ ] Refine the user experience.
 
 ---
 
-## 🎯 Recommended Path
+## ◈ CONTRIBUTING
 
-1. ✅ Read `EASIEST_WAY_TO_GET_APK.md`
-2. ✅ Run `PUSH_TO_GITHUB.bat`
-3. ✅ Wait for GitHub to build
-4. ✅ Download APK
-5. ✅ Install on phone
-6. ✅ Enjoy!
+Have an idea to improve TrueCaller?
 
----
+Contributions are welcome.
 
-## 💡 Why This is the Best Solution
+1. Fork the project.
+2. Create a feature branch.
+3. Make your changes.
+4. Test your implementation.
+5. Submit a pull request.
 
-✅ **Complete app** - All features working  
-✅ **Modern design** - Material 3, Jetpack Compose  
-✅ **Custom TTS** - Says your name + caller name  
-✅ **Easy build** - GitHub Actions (no setup)  
-✅ **Professional** - Production-ready code  
-✅ **Well documented** - 15 guide files  
+Keep changes focused, secure, and consistent with the existing architecture.
 
 ---
 
-## 🎉 Summary
+## ◈ SECURITY & PRIVACY
 
-**Your TrueCaller app is DONE!**
+Security and user privacy matter.
 
-- ✅ All code written (34 files)
-- ✅ All features working
-- ✅ Custom TTS announcement
-- ✅ Build system ready
-- ✅ Documentation complete
-
-**Next step**: Open `EASIEST_WAY_TO_GET_APK.md` and follow the steps!
+- Request permissions only when needed.
+- Keep credentials and private configuration out of source control.
+- Handle personal information responsibly.
+- Report security vulnerabilities privately to the repository maintainer.
 
 ---
 
-**You're 15 minutes away from having your APK!** 🚀
+## ◈ LICENSE
 
-Just use GitHub Actions - it's the easiest way and always works!
+No open-source license has been selected yet.
+
+Until a license is added, the project remains protected by default copyright rules.
+
+---
+
+\<div align="center">
+
+# TRUECALLER
+
+### Every call. A smarter experience.
+
+**Designed & Developed by Tiemkuoth**
+
+*Kotlin · Android · Jetpack Compose*
+
+\</div>
