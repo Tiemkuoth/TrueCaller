@@ -276,8 +276,7 @@ Please open a GitHub Issue with:
 ---
 
 ## 📜 License
-
-See the repository's license file for applicable permissions and usage conditions.
+MIT
 
 ---
 
